@@ -103,7 +103,7 @@ export default function Contact() {
   const phoneNumber = site.phone.replace(/[^\d+]/g, "");
 
   const whatsappMessage = encodeURIComponent(
-    "Hello Tynexwave! I would like to discuss a project with your team."
+    "Hello Tynexwave Technologies! I would like to discuss a project with your team."
   );
 
   return (

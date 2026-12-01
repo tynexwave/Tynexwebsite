@@ -3,8 +3,9 @@ export const site = {
   legalName: "TYNEXWAVE Technologies",
   tagline: "Your Technology. Our Innovation.",
   description: "We build thoughtful digital products, intelligent software and scalable technology for ambitious businesses.",
-  email: "hello@yourcompany.com",
-  phone: "+91 00000 00000",
+  email: "tynexwave@gmail.com",
+  phone: "+91 8553136431",
+  whatsapp: "+91 8553136431",
   location: "Bhagalpur, Bihar, India",
   nav: [
     { label: "Home", href: "/" },

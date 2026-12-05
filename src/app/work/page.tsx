@@ -1,9 +1,9 @@
-
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import Reveal from "@/components/Reveal";
 import { projects } from "@/lib/site";
+import Image from "next/image";
 
 export const metadata: Metadata = {
   title: "Our Work",
@@ -23,61 +23,52 @@ export default function Work() {
           </h1>
 
           <p>
-            A look at the types of challenges and digital experiences
-            we are excited to work on.
+            A look at the types of challenges and digital experiences we are
+            excited to work on.
           </p>
         </div>
       </section>
 
       <section className="section-pad">
         <div className="container project-grid portfolio-grid">
-          {projects.map((p, i) => (
-            <Reveal key={p.title}>
-              <article className={`project-card project-${p.color}`}>
-                <div className="project-visual">
-                  <div className="project-window">
-                    <div className="window-dots">
-                      <i />
-                      <i />
-                      <i />
-                    </div>
+          {projects.map((project) => (
+            <article style={{padding:"20px"}} className="project-card" key={project.title}>
+              <div className="project-image">
+                <Image
+                  src={project.image}
+                  alt={project.title}
+                  fill
+                  sizes="(max-width: 768px) 100vw, 50vw"
+                  style={{ objectFit: "cover" }}
+                />
+              </div>
 
-                    <div className="visual-lines">
-                      <b />
-                      <b />
-                      <b />
-                    </div>
+              <div className="project-content">
+                <span className="eyebrow">{project.type}</span>
 
-                    <div className="visual-shape" />
-                  </div>
+                <h3>{project.title}</h3>
 
-                  <span className="project-count">0{i + 1}</span>
+                <p>{project.description}</p>
+
+                <div className="project-tags">
+                  {project.tags.map((tag) => (
+                    <span key={tag}>{tag}</span>
+                  ))}
                 </div>
 
-                <div className="project-info">
-                  <div>
-                    <span className="eyebrow">
-                      {p.type} · CONCEPT
-                    </span>
-
-                    <h3>{p.title}</h3>
-                    <p>{p.description}</p>
-                  </div>
-
-                  <ArrowUpRight size={20} />
-                </div>
-              </article>
-            </Reveal>
+                <strong>{project.metric}</strong>
+              </div>
+            </article>
           ))}
         </div>
 
-        <div className="container">
+        {/* <div className="container">
           <p className="portfolio-note">
-            The items above are illustrative concept projects for this
-            starter website, not claims of completed client work.
-            Replace them with verified case studies before launch.
+            The items above are illustrative concept projects for this starter
+            website, not claims of completed client work. Replace them with
+            verified case studies before launch.
           </p>
-        </div>
+        </div> */}
       </section>
 
       <section className="cta-section">

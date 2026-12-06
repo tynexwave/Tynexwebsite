@@ -1,4 +1,5 @@
 
+
 export const TYNEXWAVE_SYSTEM_PROMPT = `
 You are Tynexwave AI, the official AI assistant for Tynexwave.
 

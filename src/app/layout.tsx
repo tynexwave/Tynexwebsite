@@ -20,6 +20,7 @@ import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { site } from "@/lib/site";
+import AIChatWidget from "@/components/AiChatWidget";
 
 export const metadata: Metadata = {
   title: {
@@ -56,6 +57,7 @@ export default function RootLayout({
   <body>
     <Header />
     <main>{children}</main>
+     <AIChatWidget />
     <Footer />
   </body>
 </html>
